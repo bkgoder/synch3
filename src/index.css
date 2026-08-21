@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Google Sans", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Space Grotesk", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-io-blue: #4285f4;
+  --color-io-red: #ea4335;
+  --color-io-yellow: #fbbc04;
+  --color-io-green: #34a853;
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer utilities {
+  .gradient-io {
+    background: linear-gradient(90deg, #4285f4, #34a853, #fbbc04, #ea4335);
+  }
+  .text-gradient-io {
+    background: linear-gradient(90deg, #4285f4, #34a853, #fbbc04, #ea4335);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .terminal-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .terminal-scrollbar::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+  }
+  .terminal-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+  }
+  .terminal-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.35);
+  }
+
+  @keyframes disclaimer-breathe {
+    0%, 100% {
+      transform: scale(1);
+      box-shadow: 0 0 16px rgba(66, 133, 244, 0.35), 0 0 32px rgba(52, 168, 83, 0.25), 0 0 48px rgba(251, 188, 4, 0.2);
+    }
+    50% {
+      transform: scale(1.02);
+      box-shadow: 0 0 28px rgba(66, 133, 244, 0.6), 0 0 52px rgba(52, 168, 83, 0.45), 0 0 76px rgba(234, 67, 53, 0.35), 0 0 90px rgba(251, 188, 4, 0.25);
+    }
+  }
+
+  .disclaimer-breathing-hover:hover {
+    animation: disclaimer-breathe 2.4s ease-in-out infinite;
+  }
+
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+

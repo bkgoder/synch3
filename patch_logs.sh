@@ -1,0 +1,2 @@
+#!/bin/bash
+sed -i 's/text-white\/80 leading-relaxed max-w-2xl bg-white\/\[0.02\] px-3 py-2 -mt-2 rounded border border-transparent hover:border-white\/5 transition-colors/text-emerald-400 leading-relaxed max-w-2xl bg-emerald-950\/20 px-3 py-2 -mt-2 rounded border border-emerald-500\/10 hover:border-emerald-500\/30 hover:bg-emerald-900\/20 transition-colors shadow-[0_0_10px_rgba(16,185,129,0.1)]/g' src/App.tsx
